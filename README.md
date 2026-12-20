@@ -44,7 +44,6 @@ Warning: starting the program runs `iptables -F` and `iptables -X` (it clears ex
 
 ## Evidence
 
-## Evidence
 
 ![Ubuntu network adapters](screenshots/01-ubuntu-network-adapters.png)
 Ubuntu VM adapters: NAT for internet, host-only for the internal lab network.
