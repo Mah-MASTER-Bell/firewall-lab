@@ -1,0 +1,39 @@
+{
+  "rules": [
+    {
+      "name": "block_social_media",
+      "action": "block",
+      "type": "domain",
+      "value": "facebook.com",
+      "reason": "Social media blocked"
+    },
+    {
+      "name": "block_gaming",
+      "action": "block",
+      "type": "domain",
+      "value": "steampowered.com",
+      "reason": "Gaming site blocked"
+    },
+    {
+      "name": "allow_educational",
+      "action": "allow",
+      "type": "domain",
+      "value": "wikipedia.org",
+      "reason": "Educational site"
+    },
+    {
+      "name": "block_ads",
+      "action": "block",
+      "type": "keyword",
+      "value": "ads",
+      "reason": "Advertisements"
+    },
+    {
+      "name": "block_vpn",
+      "action": "block",
+      "type": "keyword",
+      "value": "vpn",
+      "reason": "VPN sites blocked"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rules": [
+    {
+      "name": "block_malicious_ip",
+      "action": "block",
+      "type": "ip",
+      "value": "192.168.56.150",
+      "reason": "Suspicious IP address"
+    },
+    {
+      "name": "allow_ssh",
+      "action": "allow",
+      "type": "port",
+      "value": 22,
+      "protocol": "tcp",
+      "reason": "SSH access"
+    },
+    {
+      "name": "block_telnet",
+      "action": "block",
+      "type": "port",
+      "value": 23,
+      "protocol": "tcp",
+      "reason": "Telnet is insecure"
+    },
+    {
+      "name": "allow_icmp",
+      "action": "allow",
+      "type": "protocol",
+      "value": "icmp",
+      "reason": "Allow ping"
+    },
+    {
+      "name": "rate_limit_ssh",
+      "action": "rate_limit",
+      "type": "port",
+      "value": 22,
+      "limit": 3,
+      "time_window": 60,
+      "reason": "Prevent brute force"
+    }
+  ]
+}
