@@ -276,11 +276,11 @@ def setup_iptables():
     os.system("iptables -X 2>/dev/null")
     
     # Redirect traffic through NFQUEUE
-    os.system(f"iptables -A FORWARD -j NFQUEUE --queue-num {QUEUE_NUM}")
+    subprocess.run(["iptables", "-A", "FORWARD", "-j", "NFQUEUE", "--queue-num", str(QUEUE_NUM)], check=False)
     
     # For testing on local machine
-    os.system(f"iptables -A OUTPUT -j NFQUEUE --queue-num {QUEUE_NUM}")
-    os.system(f"iptables -A INPUT -j NFQUEUE --queue-num {QUEUE_NUM}")
+    subprocess.run(["iptables", "-A", "FORWARD", "-j", "NFQUEUE", "--queue-num", str(QUEUE_NUM)], check=False)
+    subprocess.run(["iptables", "-A", "FORWARD", "-j", "NFQUEUE", "--queue-num", str(QUEUE_NUM)], check=False)
     
     print("[✓] iptables rules set")
 
